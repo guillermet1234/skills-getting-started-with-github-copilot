@@ -74,6 +74,83 @@ section h3 {
   margin-bottom: 8px;
 }
 
+.participants-section {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-top: 1px solid #dfe3f0;
+  border-radius: 0 0 4px 4px;
+  background-color: #f0f2fa;
+}
+
+.participants-section h5 {
+  margin-bottom: 6px;
+  color: #1a237e;
+  font-size: 0.95rem;
+}
+
+.participants-section ul {
+  padding: 0;
+  color: #4a5068;
+  list-style: none;
+}
+
+.participants-section li {
+  padding: 2px 0;
+  overflow-wrap: anywhere;
+}
+
+.participants-section .participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.participant-delete-button {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 6px;
+  border: 1px solid #e0b5b5;
+  border-radius: 5px;
+  background-color: #fff;
+  color: #a83232;
+}
+
+.participant-delete-button:hover {
+  border-color: #a83232;
+  background-color: #ffebee;
+}
+
+.participant-delete-button:focus-visible {
+  outline: 2px solid #1a237e;
+  outline-offset: 2px;
+}
+
+.participant-delete-button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.participant-delete-button svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.participants-section .empty-participants {
+  color: #73798d;
+  font-style: italic;
+  list-style: none;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
